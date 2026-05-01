@@ -7,9 +7,9 @@ namespace VideoGameManager.Pages.Games
 {
     public class DeleteModel : PageModel
     {
-        private readonly GameService _gameService;
+        private readonly GamesService _gameService;
 
-        public DeleteModel(GameService gameService)
+        public DeleteModel(GamesService gameService)
         {
             _gameService = gameService;
         }

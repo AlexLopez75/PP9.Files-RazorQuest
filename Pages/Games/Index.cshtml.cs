@@ -7,8 +7,8 @@ namespace VideoGameManager.Pages.Games
 {
     public class IndexModel : PageModel
     {
-        private readonly GameService _service;
-        public IndexModel(GameService service) => _service = service;
+        private readonly GamesService _service;
+        public IndexModel(GamesService service) => _service = service;
 
         public List<Game> Games { get; set; } = new();
 

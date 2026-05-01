@@ -7,9 +7,9 @@ namespace VideoGameManager.Pages.Games
 {
     public class EditModel : PageModel
     {
-        private readonly GameService _gameService;
+        private readonly GamesService _gameService;
 
-        public EditModel(GameService gameService)
+        public EditModel(GamesService gameService)
         {
             _gameService = gameService;
         }

@@ -4,7 +4,10 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
-builder.Services.AddSingleton<GameService>();
+builder.Services.AddSingleton<GamesService>();
+builder.Services.AddScoped<GamesRepository>();
+builder.Services.AddScoped<GamesExporter>();
+builder.Services.AddScoped<GamesRanking>();
 
 var app = builder.Build();
 
